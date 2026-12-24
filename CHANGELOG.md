@@ -5,6 +5,31 @@ Sebelum 0.1.22 aplikasi ini bernama **Tekan**.
 Versi PC (installer) dan app Android (APK) selalu bernomor sama. Halaman di HP selalu ikut versi
 PC; APK hanya perlu dipasang ulang kalau catatannya menyebut perubahan di app Android.
 
+## 0.2.2 — 24 Desember 2026 (ponsel posisi tegak)
+
+- **Ponsel, posisi tegak: tombol jauh lebih besar.** Grid yang lebar disusun ulang agar memenuhi layar, misalnya 3 × 5
+  menjadi 5 baris × 3 kolom. Urutannya tetap sama, dari kiri ke kanan. Posisi landscape dan tampilan di PC tidak berubah.
+- Ponsel: tombol layar penuh kini mengikuti posisi ponsel, tidak lagi selalu memutar layar ke landscape. Pesan yang
+  meminta ponsel diputar sudah tidak ada.
+- APK tidak berubah selain nomor versinya.
+
+## 0.2.1 — tidak dirilis terpisah, termasuk di 0.2.2 (ikon, warna, dan langkah awal yang lebih mudah)
+
+- **84 ikon bawaan** untuk tombol, di **Tampilan → Pilih ikon**, dengan pencarian. Gambar sendiri tetap dapat dipakai.
+- Tombol audio baru langsung memiliki **warna** yang berbeda dari tombol lain di halaman itu, dan **ikon** yang sesuai
+  dengan namanya (misalnya "Ketawa"). Stream, Rekam, scene, dan aksi OBS lainnya juga memiliki warna masing-masing.
+- Nama file dirapikan saat menjadi label: "vine-boom-sound-effect_1.mp3" menjadi "Vine boom 1".
+- Tombol yang sudah ada tidak berubah: warna, ikon, dan labelnya tetap. Hanya simbol aksinya kini memiliki isian tipis.
+- **Klik sekali** pada aksi di panel kanan langsung membuat tombol di slot yang dipilih, atau di slot kosong berikutnya.
+  Sebelumnya perlu klik dua kali atau diseret. Tombol yang sudah ada tidak pernah tertimpa.
+- Slot kosong memiliki tanda **+**.
+- **Hubungkan Ponsel** kini dapat menampilkan kode QR untuk mengunduh aplikasi Android.
+- Saat jendela ditutup untuk pertama kali, Windows memberi tahu bahwa Fastream Deck tetap berjalan di dekat jam, beserta
+  cara menutupnya.
+- Bagian bawah huruf g, j, p, dan y pada label tidak lagi terpotong.
+- Empat warna di pilihan warna sedikit lebih gelap, sehingga label putih lebih mudah dibaca.
+- APK tidak berubah selain nomor versinya.
+
 ## 0.2.0 — 23 Desember 2026 (versi gratis dan lisensi)
 
 - **Versi gratis menjalankan 6 tombol di satu halaman**, dengan semua fitur. Grid-nya 2 × 3 (mendatar) atau 3 × 2
@@ -247,4 +272,4 @@ PC; APK hanya perlu dipasang ulang kalau catatannya menyebut perubahan di app An
 ## 0.1.0 – 0.1.14 — 20–21 Desember 2026
 
 - Versi awal Tekan, disusul audit UI, bahasa, audio, fungsional & edge case, performa, dan
-  stabilitas (rinciannya di `CLAUDE.md`).
+  stabilitas.

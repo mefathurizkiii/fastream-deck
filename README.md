@@ -54,7 +54,7 @@ Pastikan HP dan PC memakai Wi-Fi yang sama. Di PC, klik **Hubungkan Ponsel** sam
 iPhone (iOS 14.5 ke atas) dapat memakai cara ini lewat Safari, tetapi belum diuji di iPhone sungguhan.
 
 **Dengan aplikasi Android:** tampil layar penuh dan layar tetap menyala
-1. Unduh dan buka file `.apk` di HP.
+1. Unduh dan buka file `.apk` di HP. Di PC, **Hubungkan Ponsel → Tampilkan kode unduhan** menampilkan kode QR-nya.
 2. Jika diminta, izinkan pemasangan **aplikasi tidak dikenal**. Jika ditolak, lihat [APK tidak bisa dipasang?](#apk-tidak-bisa-dipasang)
 3. Buka Fastream Deck, ketuk **Pindai kode QR**, lalu arahkan kamera ke layar PC.
 
